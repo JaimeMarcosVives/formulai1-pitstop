@@ -11,12 +11,24 @@ Guía rápida para escribir código, hacer cambios y subirlos sin pisarnos.
    ```powershell
    git clone https://github.com/JaimeMarcosVives/formulai1-pitstop.git
    ```
-3. Entra en la carpeta e instala las librerías:
+3. Entra en la carpeta y crea el entorno virtual del proyecto (`.venv`) con las librerías:
    ```powershell
    cd formulai1-pitstop
-   pip install -r requirements.txt
+   python -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
    ```
+   > El `.venv` es una carpeta con el Python y las librerías **solo de este proyecto**.
+   > Cada uno crea el suyo en su ordenador; **no se sube a GitHub** (está en `.gitignore`).
+   > Necesitas Python 3.11 o superior (`python --version` para comprobarlo).
 4. Abre la carpeta en VS Code: **File → Open Folder** → `formulai1-pitstop`.
+5. Elige el kernel del notebook: arriba a la derecha → **Select Kernel** → **Python Environments…** → **`.venv`**.
+   > Si no aparece, cierra VS Code y vuelve a abrir la carpeta.
+6. Pulsa **Run All** para comprobar que todo funciona.
+
+Si alguien añade una librería nueva a `requirements.txt`, después de hacer `git pull` vuelve a ejecutar:
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
 
 ---
 
@@ -135,6 +147,10 @@ Dos personas tocaron lo mismo. **No te asustes y no borres nada:**
 ### Quiero deshacer cambios que aún no he guardado (commit)
 En VS Code, Source Control → clic derecho sobre el archivo → **Discard Changes**.
 > ⚠️ Esto borra tus cambios en ese archivo, úsalo con cuidado.
+
+### "requires the ipykernel package" o `ModuleNotFoundError: No module named 'pandas'`
+Tienes seleccionado otro Python. Cambia el kernel a **`.venv`** (paso 5 del apartado 0).
+No pulses *Install* en otro Python.
 
 ### Ver qué he cambiado
 ```powershell
