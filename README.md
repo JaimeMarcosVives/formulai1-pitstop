@@ -4,12 +4,28 @@ ML group project (SA04, Zuyd University of Applied Sciences). We predict the opt
 
 ## Team
 
-| Member | Main role |
-|---|---|
-| All | Project coordination and evaluation (shared) |
-| Jaime | Data engineer – data selection, pipeline, data quality and cleaning |
-| César | Data analyst – EDA, visualisations and specialisation topic |
-| María | ML engineer – modelling, test design and hyperparameter tuning |
+Jaime, César, María and Matias.
+
+There are no fixed roles: everyone works on every part of the project (data preparation, EDA, modelling, evaluation and coordination). Within each notebook the work is split into sections, and each section is marked with the name of the member who did it, e.g. `## 3. Exploratory data analysis  *(César)*`.
+
+## Assessment (PI6 rubric)
+
+Deliverable: a **portfolio** with the prototype, the report (extended abstract: problem statement, approach, realization, conclusion, as per the template) and a poster (as per the template). The portfolio must be complete enough to verify everything claimed in the extended abstract.
+
+> ⚠️ A complete **technology and contribution statement** is mandatory. Without it the grade is **0**.
+
+Grade = weighted average of these aspects (each scored 0 / 4 / 6 / 8 / 10):
+
+| Aspect | Weight | What is assessed |
+|---|---|---|
+| Individual assignment | 4 | Quality of each member's individual assignment |
+| Planning and organisation | 2 | Context, project objective and weekly tasks; reasonable, actionable steps, documented in the project overview |
+| Data preparation | 4 | Research (incl. the specialisation topic), method choices, implementation and results of the data preparation |
+| Modelling | 4 | Research, method choices, implementation and results of the modelling |
+| Evaluation | 4 | Research, method choices, implementation and results of the evaluation |
+| Report | 2 | All steps documented and grounded, showing the chain of evidence within the portfolio |
+
+To score 8 a part must be *complete, aligned with the project goal and well substantiated*; 10 means it also *exceeds the requirements*. In practice: every choice in the notebooks needs a Markdown cell explaining **why** (with sources where possible), not only what.
 
 ## Data
 
@@ -24,6 +40,7 @@ formulai1-pitstop/
 ├── CODE/              notebooks and code
 ├── DATASET/           original CSV files (read-only)
 │   └── processed/     cleaned datasets (created by the notebooks)
+├── CLAUDE.md          shared context for Claude sessions (project, rubric, conventions)
 ├── GUIA_EQUIPO.md     team workflow guide (Spanish)
 ├── README.md
 └── requirements.txt
